@@ -1,0 +1,1 @@
+Configuring the Sample with the REST API template.
