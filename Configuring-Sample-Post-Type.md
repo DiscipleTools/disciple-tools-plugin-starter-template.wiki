@@ -1,0 +1,1 @@
+Configuring the Post Type sample.
