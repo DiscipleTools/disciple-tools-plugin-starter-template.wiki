@@ -12,3 +12,4 @@ the Disciple Tools system.
 1. [Configuring Sample Post Type](Configuring-Sample-Post-Type)
 1. [Configuring Sample Admin Page and Menu Item](Configuring-Sample-Admin-Page-and-Menu-Item)
 1. [Configuring Languages](Configuring-Languages)
+1. [Configuring Site Link and Capabilities](Configuring-Site-Link-and-Capabilities)
