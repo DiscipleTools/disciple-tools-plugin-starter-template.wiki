@@ -7,7 +7,7 @@ This basic plugin starter has some of the basic elements to quickly launch and e
 the Disciple Tools system.
 
 1. [Refactoring the Plugin](Refactoring-the-Plugin)
-1. [Configuring Code Quality](Configuring-Code-Quality)
+1. [Installing Code Quality](Installing-Code-Quality)
 1. [Configuring Sample REST API](Configuring-Sample-REST-API)
 1. [Configuring Sample Post Type](Configuring-Sample-Post-Type)
 1. [Configuring Sample Admin Page and Menu Item](Configuring-Sample-Admin-Page-and-Menu-Item)
