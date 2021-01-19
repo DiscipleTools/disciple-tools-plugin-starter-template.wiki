@@ -1,6 +1,6 @@
 [![Build Status](https://travis-ci.com/DiscipleTools/disciple-tools-starter-plugin-template.svg?branch=master)](https://travis-ci.com/DiscipleTools/disciple-tools-starter-plugin-template)
 
-# Disciple Tools Starter Plugin
+# Disciple Tools - Starter Plugin
 
 The Disciple Tools Starter Plugin is intended to accelerate integrations and extensions to the Disciple Tools system.
 This basic plugin starter has some of the basic elements to quickly launch and extension project in the pattern of
@@ -8,6 +8,7 @@ the Disciple Tools system.
 
 ## Setting up the Starter Plugin:
 
+1. [Removing Unnecessary Components](Removing-Unnecessary-Components)
 1. [Refactoring the Plugin](Refactoring-the-Plugin)
 1. [Installing Code Quality](Installing-Code-Quality)
 1. [Configuring Remote Updating System](Configuring-Remote-Updating-System)
