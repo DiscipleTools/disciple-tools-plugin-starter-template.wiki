@@ -10,6 +10,7 @@ the Disciple Tools system.
 
 1. [Refactoring the Plugin](Refactoring-the-Plugin)
 1. [Installing Code Quality](Installing-Code-Quality)
+1. [Configuring Remote Updating System](Configuring-Remote-Updating-System)
 
 ## Configuring Sample Sections
 
