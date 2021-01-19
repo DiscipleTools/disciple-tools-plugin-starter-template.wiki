@@ -6,12 +6,12 @@ The Disciple Tools Starter Plugin is intended to accelerate integrations and ext
 This basic plugin starter has some of the basic elements to quickly launch and extension project in the pattern of
 the Disciple Tools system.
 
-## Steps to setup plugin:
+## Setup for setting up the starter plugin:
 
 1. [Refactoring the Plugin](Refactoring-the-Plugin)
 1. [Installing Code Quality](Installing-Code-Quality)
 
-## Configure Samples
+## Configuring Sample Sections
 
 1. [Configuring Sample REST API](Configuring-Sample-REST-API)
 1. [Configuring Sample Post Type](Configuring-Sample-Post-Type)
