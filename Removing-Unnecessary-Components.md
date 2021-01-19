@@ -2,6 +2,7 @@ The starter plugin is fully loaded with our best samples of the most used compon
 
 ## Removing Admin Menu Component
 
+1. Remove the line 
 1. Remove the file ```/admin/admin-menu-and-tabs.php```
 
 ## Removing Post-Type Component
