@@ -10,6 +10,9 @@ the Disciple Tools system.
 
 1. [Refactoring the Plugin](Refactoring-the-Plugin)
 1. [Installing Code Quality](Installing-Code-Quality)
+
+## Configure Samples
+
 1. [Configuring Sample REST API](Configuring-Sample-REST-API)
 1. [Configuring Sample Post Type](Configuring-Sample-Post-Type)
 1. [Configuring Sample Admin Page and Menu Item](Configuring-Sample-Admin-Page-and-Menu-Item)
