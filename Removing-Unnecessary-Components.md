@@ -22,5 +22,15 @@ The starter plugin is fully loaded with our best samples of the most used compon
 
 ## Removing Language Support
 
-1. Remove the line ```disciple-tools-starter-plugin-template.php:158```
+1. Remove the line ```disciple-tools-starter-plugin-template.php:150```
 1. Remove the folder ```/languages/```
+
+## Removing Tile
+
+1. Remove the line ```disciple-tools-starter-plugin-template.php#136```
+1. Remove the folder ```/tile/```
+
+## Removing Admin Starter
+
+1. Remove the line ```disciple-tools-starter-plugin-template.php#142```
+1. Remove the folder ```/admin/```
