@@ -15,6 +15,6 @@
 #### 4. Update the translation strings inside `default.pot` file with a multilingual software like POEdit, if you intend to make your plugin multilingual.
 
 
-## [Next Step: (3)](https://github.com/DiscipleTools/disciple-tools-starter-plugin-template/wiki/Installing-Code-Quality)
+## [Next Step: (3) Installing Code Quality](https://github.com/DiscipleTools/disciple-tools-starter-plugin-template/wiki/Installing-Code-Quality)
 
 
