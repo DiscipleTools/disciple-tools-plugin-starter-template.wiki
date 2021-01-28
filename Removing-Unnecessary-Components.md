@@ -34,3 +34,5 @@ The starter plugin is fully loaded with our best samples of the most used compon
 
 1. Remove the line ```disciple-tools-starter-plugin-template.php#142```
 1. Remove the folder ```/admin/```
+
+## [Next Step: Refactor](https://github.com/DiscipleTools/disciple-tools-starter-plugin-template/wiki/Refactoring-the-Plugin)
