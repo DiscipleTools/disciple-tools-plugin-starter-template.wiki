@@ -1,14 +1,13 @@
 ## Refactoring this plugin as your own:
 
 #### 1. Refactor all occurrences of the names:
-- `DT_Starter_Plugin`
-- `DT_Starter`
-- `dt_starter` 
-- `dt-starter`
+- `DT_Plugin_Starter`
+- `dt_plugin_starter`
+- `dt-plugin-starter` 
+- `plugin-starter-template`
 - `starter-plugin-template`
-- `starter-plugin`
 - `starter_post_type`
-- `Starter Plugin`
+- `Plugin Starter`
 
 #### 2. Rename `disciple-tools-starter-plugin.php` to the new slug of your plugin.
 #### 3. Update the `README.md`, `LICENSE`, `SECURITY`, and `CODE_OF_CONDUCT`
