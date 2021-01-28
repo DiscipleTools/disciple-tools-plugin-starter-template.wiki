@@ -20,4 +20,4 @@ $ vendor/bin/phpcs
 ```
 
 
-## [Next Step: (4) Configuring Remote Updating System]()
+## [Next Step: (4) Configuring Remote Updating System](https://github.com/DiscipleTools/disciple-tools-starter-plugin-template/wiki/Configuring-Remote-Updating-System)
