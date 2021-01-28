@@ -18,3 +18,6 @@ issues that need corrected.
 ```
 $ vendor/bin/phpcs
 ```
+
+
+## [Next Step: (4) Configuring Remote Updating System]()
