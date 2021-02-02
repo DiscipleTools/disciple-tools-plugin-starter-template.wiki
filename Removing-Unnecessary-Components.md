@@ -1,3 +1,5 @@
+[Home](Home)
+
 The starter plugin is fully loaded with our best samples of the most used components, yet many projects will not need all of them.
 
 ## Removing Admin Menu Component
