@@ -1,8 +1,12 @@
 [Home](Home)
 
-## Basic Documentation for the Disciple.Tools REST API
+## Disciple.Tools REST API Documentation
 
-[REST API Documentation for the Disciple.Tools System](https://disciple.tools/dev-docs/rest-api/)
+The Disciple.Tools REST API is documented extensively in the developer docs for Disciple.Tools.
+
+[Go to REST API documentation](https://disciple.tools/dev-docs/rest-api/)
 
 ## Customize Sample REST API
+
+This is an overview for adding your own custom endpoint with this plugin.
 
