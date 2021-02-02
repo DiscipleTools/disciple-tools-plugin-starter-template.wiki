@@ -1,3 +1,5 @@
+[Home](Home)
+
 ## Refactoring this plugin as your own:
 
 #### 1. Refactor all occurrences of the names:
