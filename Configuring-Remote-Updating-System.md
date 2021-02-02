@@ -1,3 +1,5 @@
+[Home](Home)
+
 This is the documentation for remote updating of a Disciple Tools Plugin.
 
 
