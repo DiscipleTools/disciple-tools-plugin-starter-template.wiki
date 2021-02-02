@@ -1,3 +1,5 @@
+[Home](Home)
+
 At your command line prompt, inside the plugin folder root:
 Run composer install. You will need composer installed into your system. The command below will install
 required composer elements that provide code quality tools (phpcs).
