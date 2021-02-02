@@ -6,6 +6,3 @@
 
 ## Customize Sample REST API
 
-
-
-_more required_
