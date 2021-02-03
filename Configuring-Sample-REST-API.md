@@ -8,7 +8,8 @@ The Disciple.Tools REST API is documented extensively in the developer docs for 
 
 ## Customize Sample REST API
 
-This is an overview for adding your own custom endpoint with this plugin.
+This is an overview for adding your own custom endpoint with this plugin. Notes are included in the code with @todo.
+Here is a link to the full class to review. [link](https://github.com/DiscipleTools/disciple-tools-plugin-starter-template/blob/master/rest-api/rest-api.php)
 ```
  /**
      * @todo Set the permissions your endpoint needs
