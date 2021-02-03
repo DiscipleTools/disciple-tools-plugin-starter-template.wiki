@@ -20,3 +20,4 @@ the Disciple Tools system.
 1. [Configuring Sample Admin Page and Menu Item](Configuring-Sample-Admin-Page-and-Menu-Item)
 1. [Configuring Languages](Configuring-Languages)
 1. [Configuring Site Link and Capabilities](Configuring-Site-Link-and-Capabilities)
+1. [Configuring the Custom Tile Sample](Configuring-the-Custom-Tile-Sample)
