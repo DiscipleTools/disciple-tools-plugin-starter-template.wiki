@@ -28,6 +28,8 @@ $modules["starter_base"] = [
 
 ## Setting up the `base-setup.php` file
 
+Core documentation for all these post type filters can be found [here](https://github.com/DiscipleTools/Documentation/tree/master/Theme-Core)
+
 ```
 add_action( 'after_setup_theme', [ $this, 'after_setup_theme' ], 100 );
 add_filter( 'dt_set_roles_and_permissions', [ $this, 'dt_set_roles_and_permissions' ], 20, 1 ); //after contacts
