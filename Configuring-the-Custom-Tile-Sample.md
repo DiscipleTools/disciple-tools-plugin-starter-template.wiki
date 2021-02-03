@@ -13,7 +13,7 @@ add_action( "dt_details_additional_section", [ $this, "dt_add_section" ], 30, 2 
 
 ---
 
-## @todos are added for each section that need modified inside the code.
+### @todos are added for each section that need modified inside the code.
 
 
 ```
