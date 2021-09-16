@@ -24,3 +24,4 @@ the Disciple Tools system.
 
 ## Publishing
 1. [Creating A Release](Creating-a-Release)
+1. [Publishing to Disciple.Tools](Publishing-to-Disciple.Tools)
