@@ -3,11 +3,14 @@
 - commit your code
 
 ### Option 1 - Automatic release creation
+This option has github actions automatically create a release based on the configuration options in `.github/workflows/release.yml`.
+The action waits for a tag to be pushed to the repository and creates a release when one is.
+
 - Check the  `.github/workflows/release.yml` file is updated
   - that `disciple-tools-plugin-starter-template` is replaced with your plugin's values
   - that line 26 `cp -r ... ` includes all the files you want in your release and remove any folder that were deleted
 
-- create a tag with the current version and push the tag:
+- When you want to create a release, create a tag with the current version and push the tag:
 ```
 git tag -a 0.2 -m "0.2"
 git push --tags origin master
