@@ -8,7 +8,7 @@ The action waits for a tag to be pushed to the repository and creates a release 
 
 1. Check the  `.github/workflows/release.yml` file is updated
   - that `disciple-tools-plugin-starter-template` is replaced with your plugin's values
-  - that line 26 `cp -r ... ` includes all the files you want in your release and remove any folder that were deleted
+  - that line 26 `cp -r ...`  includes all the files you want in your release and remove any folder that were deleted
 
 2. When you want to create a release, create a tag with the current version and push the tag:
 ```
