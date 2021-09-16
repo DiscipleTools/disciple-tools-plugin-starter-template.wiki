@@ -21,3 +21,6 @@ the Disciple Tools system.
 1. [Configuring Languages](Configuring-Languages)
 1. [Configuring Site Link and Capabilities](Configuring-Site-Link-and-Capabilities)
 1. [Configuring the Custom Tile Sample](Configuring-the-Custom-Tile-Sample)
+
+## Publishing
+1. [Creating A Release](Creating-a-Release)
