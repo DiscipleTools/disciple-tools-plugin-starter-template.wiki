@@ -7,7 +7,7 @@
   - that `disciple-tools-plugin-starter-template` is replaced with your plugin's values
   - that line 26 `cp -r ... ` includes all the files you want in your release and remove any folder that were deleted
 
-- create a tag with the current version and push the tab:
+- create a tag with the current version and push the tag:
 ```
 git tag -a 0.2 -m "0.2"
 git push --tags origin master
