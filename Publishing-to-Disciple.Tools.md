@@ -13,3 +13,5 @@ In order to have your plugin published on the Disciple.Tools plugins page, make 
 6. In your plugin's `README.md` file, the first line of your file should be:
 `![Plugin Banner](https://raw.githubusercontent.com/DiscipleTools/disciple-tools-plugin-starter-template/master/documentation/banner.png)`
 Make sure the URL used is your plugin's banner URL and not the one displayed in this example. Do not modify anything else in this line or the content will not be rendered properly on the Disciple.Tools plugin page.
+
+7. Send us a message with a link to your plugin on this form: https://disciple.tools/join-the-community/#join-community-form
