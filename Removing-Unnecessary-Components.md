@@ -9,27 +9,27 @@ The starter plugin is fully loaded with our best samples of the most used compon
 
 ## Removing Post-Type Component
 
-1. Remove the line ```disciple-tools-starter-plugin-template.php:99```
+1. Remove the line ```disciple-tools-starter-plugin-template.php#99```
 1. Remove the folder ```/post-type/```
 
 ## Removing REST API Component
 
-1. Remove the line ```disciple-tools-starter-plugin-template.php:91-93```
+1. Remove the line ```disciple-tools-starter-plugin-template.php#91-93```
 1. Remove the folder ```/rest-api/```
 
 ## Removing Charts Component
 
-1. Remove the line ```disciple-tools-starter-plugin-template.php:111-113```
+1. Remove the line ```disciple-tools-starter-plugin-template.php#111-113```
 1. Remove the folder ```/charts/```
 
 ## Removing Magic Links Component
 
-1. Remove the line ```disciple-tools-starter-plugin-template.php:128-129```
+1. Remove the line ```disciple-tools-starter-plugin-template.php#128-129```
 1. Remove the folder ```/magic-link/```
 
 ## Removing Language Support
 
-1. Remove the line ```disciple-tools-starter-plugin-template.php:143```
+1. Remove the line ```disciple-tools-starter-plugin-template.php#143```
 1. Remove the folder ```/languages/```
 
 ## Removing Tile
@@ -39,12 +39,12 @@ The starter plugin is fully loaded with our best samples of the most used compon
 
 ## Removing Site to Site Link Component
 
-1. Remove the line ```disciple-tools-starter-plugin-template.php:105```
+1. Remove the line ```disciple-tools-starter-plugin-template.php#105```
 1. Remove the folder ```/site-link/```
 
 ## Removing Workflows Component
 
-1. Remove the line ```disciple-tools-starter-plugin-template.php:157```
+1. Remove the line ```disciple-tools-starter-plugin-template.php#157```
 1. Remove the folder ```/workflows/```
 
 
