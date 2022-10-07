@@ -1,6 +1,12 @@
 ## Plugin/Theme maintainer
 
-1. copy the translations.yml workflow from the starter plugin into your plugin/theme under .github/workfrows/translations.yml if it's not already there
+The [Disciple tools translation service ( powered by weblate )](https://translate.disciple.tools) allows your plugin/theme to become part of a continuous localisation cycle whereby as you release your plugin/theme, weblate will pull the translation changes and notify translators of the new strings to be translated. Once they are translated they will become part of a pull request back into your repository so that you can benefit from a quicker smoother translation process.
+
+Weblate allows Disciple.Tools to organise itself better with regards to coordinating translators across all projects and repositories as well as allowing quicker translation by making use of existing translations across all projects and machine translation.
+
+In order to opt in your plugin/theme to benefit from the continuous localisation provided by the [Disciple tools translation service ( powered by weblate )](https://translate.disciple.tools) you will need to follow the following steps.
+
+1. copy the translations.yml workflow from [the starter plugin](https://github.com/DiscipleTools/disciple-tools-plugin-starter-template) into your plugin/theme under .github/workfrows/translations.yml if it's not already there
 2. edit the translations.yml workflow where indicated in the file
 4. create a webhook on the repository, to fire when a push is made, with the url https://translate.disciple.tools/hooks/github
 	1. Go to repository settings e.g. https://github.com/squigglybob/disciple-tools-prayer-campaigns/settings
