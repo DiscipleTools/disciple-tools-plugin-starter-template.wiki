@@ -2,6 +2,17 @@
 
 The [Disciple tools translation service ( powered by weblate )](https://translate.disciple.tools) allows your plugin/theme to become part of a continuous localisation cycle whereby as you release your plugin/theme, weblate will pull the translation changes and notify translators of the new strings to be translated. Once they are translated they will become part of a pull request back into your repository so that you can benefit from a quicker smoother translation process.
 
+```mermaid
+flowchart TD
+Developers:::green --1. create release by pushing e.g. 1.2.3 tag--> R([Repository])
+R -. 2. Update translations .-> R
+R --3. Pull--> W([Weblate])
+W --4. Notifies-->T[Translators]:::green
+T --5. Translate--> W
+W --6. Push--> R
+classDef green fill:#144C3E, color:#FFF
+```
+
 Weblate allows Disciple.Tools to organise itself better with regards to coordinating translators across all projects and repositories as well as allowing quicker translation by making use of existing translations across all projects and machine translation.
 
 In order to opt in your plugin/theme to benefit from the continuous localisation provided by the [Disciple tools translation service ( powered by weblate )](https://translate.disciple.tools) you will need to follow the following steps.
@@ -17,18 +28,6 @@ In order to opt in your plugin/theme to benefit from the continuous localisation
 	* https url of your repository
 	* the name of your master branch ( if not master, e.g. main )
 	* location of your .pot file
-
-```mermaid
-flowchart TD
-Developers:::green --1. create release by pushing e.g. 1.2.3 tag--> R([Repository])
-R -. 2. Update translations .-> R
-R --3. Pull--> W([Weblate])
-W --4. Notifies-->T[Translators]:::green
-T --5. Translate--> W
-W --6. Push--> R
-classDef green fill:#144C3E, color:#FFF
-```
-
 
 The .pot file in your languages directory will be updated by the translations workflow when a release of your plugin is made (unless you modified the workflow to run on a different trigger)
 
