@@ -1,5 +1,3 @@
-# Plugin Translation Documentation
-
 ## Plugin/Theme maintainer
 
 1. copy the translations.yml workflow from the starter plugin into your plugin/theme under .github/workfrows/translations.yml if it's not already there
