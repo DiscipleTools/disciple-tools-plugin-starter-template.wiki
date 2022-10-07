@@ -12,6 +12,18 @@
 	* the name of your master branch ( if not master, e.g. main )
 	* location of your .pot file
 
+```mermaid
+flowchart TD
+Developers:::green --1. release--> R([Repository])
+R -. 2. Update translations .-> R
+R --3. Pull--> W([Weblate])
+W --4. Notifies-->T[Translators]:::green
+T --5. Translate--> W
+W --6. Push--> R
+classDef green fill:#144C3E, color:#FFF
+```
+
+
 The .pot file in your languages directory will be updated by the translations workflow when a release of your plugin is made (unless you modified the workflow to run on a different trigger)
 
 ( A new release is triggered when a new *.* tag is pushed to the repo )
