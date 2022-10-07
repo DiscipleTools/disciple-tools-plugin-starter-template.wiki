@@ -12,8 +12,10 @@
 	* the name of your master branch ( if not master, e.g. main )
 	* location of your .pot file
 
-The .pot file in your languages directory will be updated by this workflow when a release of your plugin is made (unless you modified the workflow to run on a different trigger)
+The .pot file in your languages directory will be updated by the translations workflow when a release of your plugin is made (unless you modified the workflow to run on a different trigger)
+
 ( A new release is triggered when a new *.* tag is pushed to the repo )
+
 This will trigger weblate to recieve any new strings that you might have made in this release.
 Once they are translated you can either wait until the next release to merge them into the next release or create a point release with the translations merged in.
 
