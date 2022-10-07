@@ -3,9 +3,9 @@
 1. copy the translations.yml workflow from the starter plugin into your plugin/theme under .github/workfrows/translations.yml if it's not already there
 2. edit the translations.yml workflow where indicated in the file
 4. create a webhook on the repository, to fire when a push is made, with the url https://translate.disciple.tools/hooks/github
-	1. Go to repository settings
+	1. Go to repository settings e.g. https://github.com/squigglybob/disciple-tools-prayer-campaigns/settings
 	2. click on webhooks
-	3. add new webhook with the url above
+	3. add new webhook with the url https://translate.disciple.tools/hooks/github ( You can use the default options other than the url )
 6. Send the following details to the weblate admin so that they can add your repository to the translation software
 	* name of the plugin/theme
 	* https url of your repository
