@@ -20,8 +20,11 @@ Once they are translated you can either wait until the next release to merge the
 ## Weblate admin
 
 Add new component to weblate with the details given for the repository.
+
 **Version Control System**: Github Pull Request
+
 **Source Code repository**: repo https url
+
 **Repository branch**: master (or the branch given by the plugin maintainer)
 
 Leave the push url and branch empty, so that weblate will create a PR from a fork that it will make.
