@@ -13,7 +13,7 @@ W --6. Push--> R
 classDef green fill:#144C3E, color:#FFF
 ```
 
-Weblate allows Disciple.Tools to organise itself better with regards to coordinating translators across all projects and repositories as well as allowing quicker translation by making use of existing translations across all projects and machine translation.
+Weblate allows Disciple.Tools to organise itself better with regards to coordinating translators across all projects and repositories as well as allowing quicker translation by making use of machine translation and existing translations across all projects.
 
 In order to opt in your plugin/theme to benefit from the continuous localisation provided by the [Disciple tools translation service ( powered by weblate )](https://translate.disciple.tools) you will need to follow the following steps.
 
