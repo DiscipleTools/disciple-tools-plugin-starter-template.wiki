@@ -14,7 +14,7 @@
 
 ```mermaid
 flowchart TD
-Developers:::green --1. release (push e.g. 1.2.3 tag)--> R([Repository])
+Developers:::green --1. release \(push e.g. 1.2.3 tag\)--> R([Repository])
 R -. 2. Update translations .-> R
 R --3. Pull--> W([Weblate])
 W --4. Notifies-->T[Translators]:::green
