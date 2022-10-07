@@ -14,7 +14,7 @@
 
 ```mermaid
 flowchart TD
-Developers:::green --1. release--> R([Repository])
+Developers:::green --1. release (push *.* tag)--> R([Repository])
 R -. 2. Update translations .-> R
 R --3. Pull--> W([Weblate])
 W --4. Notifies-->T[Translators]:::green
@@ -26,7 +26,7 @@ classDef green fill:#144C3E, color:#FFF
 
 The .pot file in your languages directory will be updated by the translations workflow when a release of your plugin is made (unless you modified the workflow to run on a different trigger)
 
-( A new release is triggered when a new *.* tag is pushed to the repo )
+( A new release is triggered when a new `*.*` tag is pushed to the repo )
 
 When the .pot file changes in the master branch, the webhook will notify weblate to pull the new translation changes from this release
 
