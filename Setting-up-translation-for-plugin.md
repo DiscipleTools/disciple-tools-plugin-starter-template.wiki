@@ -16,8 +16,11 @@ The .pot file in your languages directory will be updated by the translations wo
 
 ( A new release is triggered when a new *.* tag is pushed to the repo )
 
-This will trigger weblate to recieve any new strings that you might have made in this release.
-Once they are translated you can either wait until the next release to merge them into the next release or create a point release with the translations merged in.
+When the .pot file changes in the master branch, the webhook will notify weblate to pull the new translation changes from this release
+
+Once they are translated in weblate, they will go into a PR that you can merge back into master when you are ready.
+
+You can then either merge them in and create a point release with the translations merged in or just merge them in for the next release that you have planned.
 
 ## Weblate admin
 
