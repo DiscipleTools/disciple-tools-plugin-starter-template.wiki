@@ -59,12 +59,15 @@ Make any other changes necessary.
 After weblate has added the component:
 Add any Add-ons needed for this component
 
-e.g. 
-1. Machine Translation
+Required
+1. Generate .mo files
+2. Update .po files to match .pot files
+3. Squash Git commits
+
+Optional
+1. Automatic Translation
 	1. Add Weblate translation memory
 	2. Add google translate
-2. Generate .mo files
-3. Update .po files to match .pot files
 
 ### Things already done to make the fork and PRs work
 
