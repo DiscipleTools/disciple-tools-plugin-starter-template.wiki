@@ -17,13 +17,13 @@ Weblate allows Disciple.Tools to organise itself better with regards to coordina
 
 In order to opt in your plugin/theme to benefit from the continuous localisation provided by the [Disciple tools translation service ( powered by weblate )](https://translate.disciple.tools) you will need to follow the following steps.
 
-1. copy the translations.yml workflow from [the starter plugin](https://github.com/DiscipleTools/disciple-tools-plugin-starter-template) into your plugin/theme under .github/workfrows/translations.yml if it's not already there
-2. edit the translations.yml workflow where indicated in the file
-4. create a webhook on the repository, to fire when a push is made, with the url https://translate.disciple.tools/hooks/github
+1. Copy the translations.yml workflow from [the starter plugin](https://github.com/DiscipleTools/disciple-tools-plugin-starter-template) into your plugin/theme under .github/workfrows/translations.yml if it's not already there. And copy the languages/terms_to_exclude.pot file too.
+2. Edit the translations.yml and update the `wp i18n` command if needed.
+4. Create a webhook on the repository, to fire when a push is made, with the url https://translate.disciple.tools/hooks/github
 	1. Go to repository settings e.g. https://github.com/squigglybob/disciple-tools-prayer-campaigns/settings
 	2. click on webhooks
 	3. add new webhook with the url https://translate.disciple.tools/hooks/github ( You can use the default options other than the url )
-6. Send the following details to the weblate admin so that they can add your repository to the translation software
+6. Send the following details to the weblate admin so that they can add your repository to the translation software using this: [Webform](https://disciple.tools/wp-content/plugins/disciple-tools-webform/public/form.php?token=49280784db53317dc35b343fa2bac030)
 	* name of the plugin/theme
 	* https url of your repository
 	* the name of your master branch ( if not master, e.g. main )
