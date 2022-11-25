@@ -19,7 +19,7 @@ In order to opt in your plugin/theme to benefit from the continuous localisation
 
 1. Copy the translations.yml workflow from [the starter plugin](https://github.com/DiscipleTools/disciple-tools-plugin-starter-template) into your plugin/theme under .github/workfrows/translations.yml if it's not already there. And copy the languages/terms_to_exclude.pot file too.
 2. Edit the translations.yml and update the `wp i18n` command if needed.
-4. Create a webhook on the repository, to fire when a push is made, with the url https://translate.disciple.tools/hooks/github
+4. Create a webhook on the repository, to fire when a push is made, with the url: `https://translate.disciple.tools/hooks/github`
 	1. Go to repository settings e.g. https://github.com/squigglybob/disciple-tools-prayer-campaigns/settings
 	2. click on webhooks
 	3. add new webhook with the url https://translate.disciple.tools/hooks/github ( You can use the default options other than the url )
