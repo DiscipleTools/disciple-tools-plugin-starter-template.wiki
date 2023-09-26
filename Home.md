@@ -22,7 +22,7 @@ the Disciple Tools system.
 1. [Configuring Languages](Configuring-Languages)
 1. [Configuring Site Link and Capabilities](Configuring-Site-Link-and-Capabilities)
 1. [Configuring the Custom Tile Sample](Configuring-the-Custom-Tile-Sample)
-1. [Configuring the Custom Tile Sample](Configuring-the-Custom-Tile-Sample)
+1. [Configuring Sample Magic Links](Configuring-sample-magic-links)
 
 ## Publishing
 1. [Creating A Release](Creating-a-Release)
