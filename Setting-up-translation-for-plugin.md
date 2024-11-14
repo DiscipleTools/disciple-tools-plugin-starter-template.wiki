@@ -23,7 +23,7 @@ In order to opt in your plugin/theme to benefit from the continuous localisation
 	1. Go to repository settings e.g. https://github.com/squigglybob/disciple-tools-prayer-campaigns/settings
 	2. click on webhooks
 	3. add new webhook with the url https://translate.disciple.tools/hooks/github ( You can use the default options other than the url )
-6. Send the following details to the weblate admin so that they can add your repository to the translation software using this: [Webform](https://disciple.tools/wp-content/plugins/disciple-tools-webform/public/form.php?token=49280784db53317dc35b343fa2bac030)
+6. Send the following details to the weblate admin so that they can add your repository to the translation software using this: [Webform](https://disciple.tools/plugin-translation/)
 	* name of the plugin/theme
 	* https url of your repository
 	* the name of your master branch ( if not master, e.g. main )
